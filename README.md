@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover-banner.png" alt="PaySim Fraud Risk Analytics cover banner" width="100%">
+  <img src="Assets/cover-banner.png" alt="PaySim Fraud Risk Analytics cover banner" width="100%">
 </p>
 
 # PaySim Fraud Risk Analytics
