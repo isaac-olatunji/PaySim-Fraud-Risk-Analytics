@@ -41,7 +41,7 @@ The report is **descriptive and diagnostic**. It is not a real time fraud detect
 ### Page 1: Fraud Risk Overview
 *How significant is the fraud problem?*
 
-![Fraud Risk Overview](screenshots/p1-01-full-page.png)
+![Fraud Risk Overview](Screenshots/Fraud-Risk-Overview.png)
 
 Executive view of transaction volume and value, observed fraud volume and value, and fraud activity across 743 simulation steps.
 
