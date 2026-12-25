@@ -62,7 +62,7 @@ Explores origin balance depletion, how much of the origin balance each transacti
 ### Page 4: Fraud Monitoring & Investigation
 *Which transaction patterns warrant further investigation?*
 
-![Fraud Monitoring and Investigation](Screenshots/Fraud-Monitoring-&-Investigation/Fraud-Monitoring-and-Investigation.png)
+![Fraud Monitoring and Investigation](Screenshots/Fraud-Monitoring-&-Investigation/Fraud-Monitoring-&-Investigation.png)
 
 Summarizes four investigation thresholds (over $500K, over $1M, over $5M and exactly $10M) and compares separate scatter plots for fraud-labelled and legitimate transactions.
 
