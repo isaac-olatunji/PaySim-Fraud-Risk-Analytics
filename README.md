@@ -48,21 +48,21 @@ Executive view of transaction volume and value, observed fraud volume and value,
 ### Page 2: Risk Concentration
 *Which transaction types and value ranges carry the greatest observed fraud exposure?*
 
-![Risk Concentration](screenshots/p2-01-full-page.png)
+![Risk Concentration](Screenshots/Risk-Concentration/Risk-Concentration-overview.png)
 
 Compares observed fraud rates and fraud-labelled value by transaction type and amount band, with a transaction type by amount band risk matrix and an exact $10M investigation lead.
 
 ### Page 3: Fraud Behavior
 *What do fraud-labelled transactions look like at the balance level?*
 
-![Fraud Behavior](screenshots/p3-01-full-page.png)
+![Fraud Behavior](Screenshots/Fraud-Behaviour/FraudBehaviourOverview.png)
 
 Explores origin balance depletion, how much of the origin balance each transaction takes, balance discrepancies and behavior segments. Comparisons are limited to CASH_OUT and TRANSFER, the only types with fraud-labelled transactions.
 
 ### Page 4: Fraud Monitoring & Investigation
 *Which transaction patterns warrant further investigation?*
 
-![Fraud Monitoring and Investigation](screenshots/p4-01-full-page.png)
+![Fraud Monitoring and Investigation](Screenshots/Fraud-Monitoring-&-Investigation/FraudMonitoringandInvestigation.png)
 
 Summarizes four investigation thresholds (over $500K, over $1M, over $5M and exactly $10M) and compares separate scatter plots for fraud-labelled and legitimate transactions.
 
