@@ -55,7 +55,7 @@ Compares observed fraud rates and fraud-labelled value by transaction type and a
 ### Page 3: Fraud Behavior
 *What do fraud-labelled transactions look like at the balance level?*
 
-![Fraud Behavior](Screenshots/Fraud-Behaviour/Fraud-Behaviour-Overview.png)
+![Fraud Behavior](Screenshots/Fraud-Behaviour/Fraud-Behavior-Overview.png)
 
 Explores origin balance depletion, how much of the origin balance each transaction takes, balance discrepancies and behavior segments. Comparisons are limited to CASH_OUT and TRANSFER, the only types with fraud-labelled transactions.
 
