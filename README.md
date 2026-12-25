@@ -55,14 +55,14 @@ Compares observed fraud rates and fraud-labelled value by transaction type and a
 ### Page 3: Fraud Behavior
 *What do fraud-labelled transactions look like at the balance level?*
 
-![Fraud Behavior](Screenshots/Fraud-Behaviour/FraudBehaviourOverview.png)
+![Fraud Behavior](Screenshots/Fraud-Behaviour/Fraud-Behaviour-Overview.png)
 
 Explores origin balance depletion, how much of the origin balance each transaction takes, balance discrepancies and behavior segments. Comparisons are limited to CASH_OUT and TRANSFER, the only types with fraud-labelled transactions.
 
 ### Page 4: Fraud Monitoring & Investigation
 *Which transaction patterns warrant further investigation?*
 
-![Fraud Monitoring and Investigation](Screenshots/Fraud-Monitoring-&-Investigation/FraudMonitoringandInvestigation.png)
+![Fraud Monitoring and Investigation](Screenshots/Fraud-Monitoring-&-Investigation/Fraud-Monitoring-and-Investigation.png)
 
 Summarizes four investigation thresholds (over $500K, over $1M, over $5M and exactly $10M) and compares separate scatter plots for fraud-labelled and legitimate transactions.
 
